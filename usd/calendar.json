@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:05:08Z",
+  "updated": "2026-12-10T22:48:28Z",
   "events": [
     {
       "title": "ANZ Job Advertisements m/m",
@@ -602,22 +602,6 @@
       "previous": ""
     },
     {
-      "title": "M2 Money Supply y/y",
-      "country": "CNY",
-      "date": "2026-12-10T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "7.1%",
-      "previous": "7.1%"
-    },
-    {
-      "title": "New Loans",
-      "country": "CNY",
-      "date": "2026-12-10T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "220B",
-      "previous": "-100B"
-    },
-    {
       "title": "Eurogroup Meetings",
       "country": "EUR",
       "date": "2026-12-10T05:15:00-05:00",
@@ -684,7 +668,7 @@
     {
       "title": "Federal Budget Balance",
       "country": "USD",
-      "date": "2026-12-10T14:00:00-05:00",
+      "date": "2026-12-10T13:58:00-05:00",
       "impact": "Low",
       "forecast": "-264.7B",
       "previous": "-404.1B"
@@ -768,6 +752,22 @@
       "impact": "Low",
       "forecast": "-0.2%",
       "previous": "1.2%"
+    },
+    {
+      "title": "M2 Money Supply y/y",
+      "country": "CNY",
+      "date": "2026-12-11T04:03:00-05:00",
+      "impact": "Low",
+      "forecast": "7.1%",
+      "previous": "7.1%"
+    },
+    {
+      "title": "New Loans",
+      "country": "CNY",
+      "date": "2026-12-11T04:03:00-05:00",
+      "impact": "Low",
+      "forecast": "220B",
+      "previous": "-100B"
     },
     {
       "title": "Consumer Inflation Expectations",
