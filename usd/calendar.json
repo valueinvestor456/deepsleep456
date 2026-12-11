@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:48:28Z",
+  "updated": "2026-12-11T15:09:49Z",
   "events": [
     {
       "title": "ANZ Job Advertisements m/m",
@@ -674,20 +674,20 @@
       "previous": "-404.1B"
     },
     {
+      "title": "Mid-Year Economic and Fiscal Outlook",
+      "country": "AUD",
+      "date": "2026-12-10T16:30:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
+    },
+    {
       "title": "BusinessNZ Manufacturing Index",
       "country": "NZD",
       "date": "2026-12-10T16:30:00-05:00",
       "impact": "Low",
       "forecast": "",
       "previous": "54.9"
-    },
-    {
-      "title": "Mid-Year Economic and Fiscal Outlook",
-      "country": "AUD",
-      "date": "2026-12-10T19:03:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
     },
     {
       "title": "GDP m/m",
@@ -752,22 +752,6 @@
       "impact": "Low",
       "forecast": "-0.2%",
       "previous": "1.2%"
-    },
-    {
-      "title": "M2 Money Supply y/y",
-      "country": "CNY",
-      "date": "2026-12-11T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "7.1%",
-      "previous": "7.1%"
-    },
-    {
-      "title": "New Loans",
-      "country": "CNY",
-      "date": "2026-12-11T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "220B",
-      "previous": "-100B"
     },
     {
       "title": "Consumer Inflation Expectations",
