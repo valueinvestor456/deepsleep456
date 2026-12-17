@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:09:03Z",
+  "updated": "2026-12-17T22:07:22Z",
   "events": [
     {
       "title": "BusinessNZ Services Index",
@@ -800,14 +800,6 @@
       "impact": "Low",
       "forecast": "-0.1%",
       "previous": "0.3%"
-    },
-    {
-      "title": "NHPI m/m",
-      "country": "CAD",
-      "date": "2026-12-17T08:30:00-05:00",
-      "impact": "Low",
-      "forecast": "-0.1%",
-      "previous": "-0.2%"
     },
     {
       "title": "RMPI m/m",
